@@ -1,0 +1,12 @@
+/* NYC TaxiTrack — small additions on top of Bootstrap */
+.table-results th {
+    white-space: nowrap;
+}
+
+.intro-card {
+    border-left: 4px solid #0d6efd;
+}
+
+.stat-card {
+    min-height: 5rem;
+}
